@@ -1,4 +1,4 @@
-### Test de non-regression : 
+### Test de non-regression
 
 **Scenario 1 - Salon Privee - Pas de moderateur**
 
