@@ -21,12 +21,12 @@
 **Scenario 4 - Salon Externe - Pas de moderateur**
 * 6 Participants : 1 admin - 3 par defaut - 2 externe
 * Admin quitte le salon
-* => resultat attendu : les 3 par default doivent devenir admin , les 2 externes doivent rester pareil
+* => resultat attendu : aucun changement
 
 **Scenario 5 - Salon Externe - Moderateur**
 * 6 Participants : 1 admin - 2 moderateurs - 1 par defaut - 2 externe
 * Admin quitte le salon
-* => resultat attendu : 2 moderateurs doivent devenir admin
+* => resultat attendu : aucun changement
 
 **Scenario 6 - Salon Externe - Quitter le salon**
 * Je cree un salon externe
