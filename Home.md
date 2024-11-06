@@ -11,7 +11,6 @@
 * 3 Participants : 2 admin - 1 par defaut
 * 1 Admin quitte le salon
 * => resultat attendu : 1 admin doit rester admin, 1 par defaut doit rester par defaut
-* Note : tous les invites seront admin
 
 **Scenario 3 - Salon Privee - Moderateur**
 * 3 Participants : 1 admin - 1 moderateur - 1 par defaut
